@@ -1,0 +1,18 @@
+# Icarus Verilog & GTKWave artifacts
+*.vvp
+*.vcd
+*.lxt2
+
+# Vivado temporary logs, journals, caches, and binary checkpoints
+*.log
+*.jou
+*.str
+*.dcp
+.Xil/
+vivado/.Xil/
+vivado/out/*.dcp
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,45 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.2 (win64) Build 6713330 Sat Nov 07 01:26:36 MST 2026
+| Date         : Mon Nov 30 23:21:38 2026
+| Host         : Pavilion running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file E:/RV32I_BBW_Lockstep/vivado/out/utilization_post_route.rpt
+| Design       : bbw_lockstep_soc
+| Device       : xc7a35tcpg236-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------+------------------------+------------+------------+---------+------+------+--------+--------+------------+
+|       Instance       |         Module         | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++----------------------+------------------------+------------+------------+---------+------+------+--------+--------+------------+
+| bbw_lockstep_soc     |                  (top) |       4806 |       4806 |       0 |    0 | 4568 |      0 |      0 |          0 |
+|   (bbw_lockstep_soc) |                  (top) |         41 |         41 |       0 |    0 |   32 |      0 |      0 |          0 |
+|   u_core_checker     |    riscv_pipelined_top |       2239 |       2239 |       0 |    0 | 1651 |      0 |      0 |          0 |
+|     (u_core_checker) |    riscv_pipelined_top |        470 |        470 |       0 |    0 |  659 |      0 |      0 |          0 |
+|     u_alu            |                    alu |        578 |        578 |       0 |    0 |    0 |      0 |      0 |          0 |
+|       (u_alu)        |                    alu |        477 |        477 |       0 |    0 |    0 |      0 |      0 |          0 |
+|       u_bbw_voter    |         bbw_voter_unit |        101 |        101 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     u_regfile        |                regfile |       1116 |       1116 |       0 |    0 |  992 |      0 |      0 |          0 |
+|   u_core_master      | riscv_pipelined_top__1 |       2231 |       2231 |       0 |    0 | 1654 |      0 |      0 |          0 |
+|     (u_core_master)  | riscv_pipelined_top__1 |        463 |        463 |       0 |    0 |  662 |      0 |      0 |          0 |
+|     u_alu            |                 alu__1 |        576 |        576 |       0 |    0 |    0 |      0 |      0 |          0 |
+|       (u_alu)        |                 alu__1 |        475 |        475 |       0 |    0 |    0 |      0 |      0 |          0 |
+|       u_bbw_voter    |      bbw_voter_unit__1 |        101 |        101 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     u_regfile        |             regfile__1 |       1116 |       1116 |       0 |    0 |  992 |      0 |      0 |          0 |
+|   u_lockstep_checker |       lockstep_checker |        122 |        122 |       0 |    0 |  136 |      0 |      0 |          0 |
+|   u_mmio_pwm         |      mmio_pwm_actuator |         75 |         75 |       0 |    0 |   25 |      0 |      0 |          0 |
+|   u_recovery_unit    |          recovery_unit |        100 |        100 |       0 |    0 | 1070 |      0 |      0 |          0 |
++----------------------+------------------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

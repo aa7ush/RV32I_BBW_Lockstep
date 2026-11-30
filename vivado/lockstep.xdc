@@ -1,0 +1,3 @@
+create_clock -period 10.000 -name clk [get_ports clk]
+set_input_delay  -clock clk 1.500 [get_ports {rst m_imem_rdata[*] c_imem_rdata[*] dmem_rdata[*] sensor_ch_a[*] sensor_ch_b[*]}]
+set_output_delay -clock clk 1.500 [get_ports {m_imem_addr[*] c_imem_addr[*] dmem_mem_read dmem_mem_write dmem_funct3[*] dmem_addr[*] dmem_wdata[*] active_duty_cycle[*] brake_pwm_out fault_led_red healthy_led_blue mismatch_detected failsafe_lock recovery_count[*]}]
